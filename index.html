@@ -9,22 +9,63 @@
     <link href="https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Geist+Mono:ital,wght@0,100..900;1,100..900&family=Geist+Pixel&display=swap" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-<body class="flex items-center justify-center flex-col">
+<body class="flex overflow-x-hidden items-center justify-center flex-col">
     <div class="hero h-[100vh] flex items-center flex-col justify-center">
         <img src="linux.gif" class="hover:w-[160px] w-[150px]" alt="" srcset="">
-        <div class="mt-7 text-center font-bold text-6xl">
+        <div class="mt-7 title text-center font-bold text-6xl">
             why you should <br> use linux?
         </div>
         <div class="mt-7 text-center tracking-tighter description">well atleast you should try it once <br>its worth it :)</div>
+        <div class="btn px-8 cursor-pointer mt-7 italic py-3 bg-black rounded-lg text-white">know why?</div>
+        <div class="mt-25  logo-scroll gap-16 w-max h-10 flex items-center">
+            <img class="logo shrink-0 grayscale-[100%] h-5 brightness-[60%] contrast-[1000%] opacity-50" src="distros/alpine_linux-primary.png" alt="" srcset="">
+            <img class="logo shrink-0 grayscale-[100%] h-5 brightness-[60%] contrast-[1000%] opacity-50" src="distros/arch-linux-primary.png" alt="" srcset="">
+            <img class="logo shrink-0 grayscale-[100%] h-5 brightness-[60%] contrast-[1000%] opacity-50" src="distros/debian-primary.png">
+            <img class="logo shrink-0 grayscale-[100%] h-5 brightness-[60%] contrast-[1000%] opacity-50" src="distros/fedora-primary.png" alt="" srcset="">
+            <img class="logo shrink-0 grayscale-[100%] h-5 brightness-[60%] contrast-[1000%] opacity-50" src="distros/linux-mint-primary.png" alt="" srcset="">
+            <img class="logo shrink-0 grayscale-[100%] h-5 brightness-[60%] contrast-[1000%] opacity-50" src="distros/ubuntu-primary.png" alt="" srcset="">
+            <img class="logo shrink-0 grayscale-[100%] h-5 brightness-[60%] contrast-[1000%] opacity-50" src="distros/manjaro-primary.png" alt="" srcset="">
+            <img class="logo shrink-0 grayscale-[100%] h-5 brightness-[60%] contrast-[1000%] opacity-50" src="distros/alpine_linux-primary.png" alt="" srcset="">
+            <img class="logo shrink-0 grayscale-[100%] h-5 brightness-[60%] contrast-[1000%] opacity-50" src="distros/arch-linux-primary.png" alt="" srcset="">
+            <img class="logo shrink-0 grayscale-[100%] h-5 brightness-[60%] contrast-[1000%] opacity-50" src="distros/debian-primary.png">
+            <img class="logo shrink-0 grayscale-[100%] h-5 brightness-[60%] contrast-[1000%] opacity-50" src="distros/fedora-primary.png" alt="" srcset="">
+            <img class="logo shrink-0 grayscale-[100%] h-5 brightness-[60%] contrast-[1000%] opacity-50" src="distros/linux-mint-primary.png" alt="" srcset="">
+            <img class="logo shrink-0 grayscale-[100%] h-5 brightness-[60%] contrast-[1000%] opacity-50" src="distros/ubuntu-primary.png" alt="" srcset="">
+            <img class="logo shrink-0 grayscale-[100%] h-5 brightness-[60%] contrast-[1000%] opacity-50" src="distros/manjaro-primary.png" alt="" srcset="">
+        </div>
     </div>
+    <script src="index.js"></script>
 </body>
 <style>
+    .logo:hover {
+        cursor: pointer;
+        transition: all 0.2s ease;
+        filter: grayscale(0%) contrast(100%) brightness(100%) saturate(200%) ;
+    }
+    .logo-scroll {
+        transition: all 0.2s ease;
+    }
+    /* .logo-scroll {
+        animation: scroll-logos 25s linear infinite;
+    }
+    .logo-scroll:hover {
+        animation-play-state: paused;
+    } */
+    /* @keyframes scroll-logos {
+        to {
+            transform: translateX(-50%);
+        }
+    } */
+    *::selection {
+        color: black;
+        background: #F4BC00;
+    }
     *{
-        font-family: 'BBH Bogle';
+        font-family: 'Geist Mono';
         transition: 0.2s all ease-in-out;
     }
-    .description {
-        font-family: 'Geist Mono'
+    .title {
+        font-family: 'BBH Bogle'
     }
 </style>
 </html>
