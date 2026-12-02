@@ -7,6 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Geist+Mono:ital,wght@0,100..900;1,100..900&family=Geist+Pixel&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=check_circle,cancel" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 <body class="flex items-center justify-center flex-col">
@@ -16,7 +17,9 @@
             why you should <br> use linux?
         </div>
         <div class="mt-7 text-center tracking-tighter description">well atleast you should try it once <br>its worth it :)</div>
-        <div class="btn px-8 cursor-pointer mt-7 italic py-3 bg-black rounded-lg text-white">know why?</div>
+        <a href="#why">
+            <div class="btn px-8 cursor-pointer mt-7 italic py-3 bg-black rounded-lg text-white">know why?</div>
+        </a>
         <div class="mt-25 scroll-wrap overflow-x-hidden w-[96vw] max-w-[600px]">
             <div class="logo-scroll gap-16 w-max h-10 flex items-center ">
             <img class="logo shrink-0 grayscale-[100%] h-5 brightness-[60%] contrast-[1000%] opacity-50" src="distros/alpine_linux-primary.png" alt="" srcset="">
@@ -37,7 +40,7 @@
         </div>
         
     </div>
-    <div class="about flex items-center justify-center w-full bg-black text-white">
+    <div  class="about flex items-center justify-center w-full bg-black text-white">
         <div class="w-[90%] items-center max-w-[1200px] gap-20 md:space-between px-5 py-30 flex flex-col md:flex-row">
             <div class="text">
                 <div class="title text-5xl md:text-6xl lg:text-8xl text-nowrap">what's linux?</div>
@@ -54,7 +57,7 @@
             </div>
         </div>
     </div> 
-    <div class="features w-full flex-col gap-20 flex items-center justify-center py-20 md:py-30 mb-10">
+    <div id="why" class="features w-full flex-col gap-20 flex items-center justify-center py-20 md:py-30 mb-10">
         <div class="box-1 w-[90%] max-w-[1200px] flex gap-20 md:gap-2 md:flex-row justify-center flex-col">
             <div class="hidden max-w-[200px] md:flex img w-full items-center justify-center items-center">
                 <img class="" src="distros/ubuntu-primary.png">
@@ -62,13 +65,12 @@
             <div class="text px-8">
                 <div class="title text-5xl">Distros</div>
                 <div class="description mt-4">
-                    - <b>Ubuntu</b> Lorem ipsum dolor sit amet.<br>
-                    - <b>Manjaro</b> Lorem ipsum dolor sit amet.<br>
-                    - <b>Arch Linux</b> Lorem ipsum dolor sit amet.<br>
-                    - <b>Fedora</b> Lorem ipsum dolor sit amet.<br>
-                    - <b>Debian</b> Lorem ipsum dolor sit amet.<br>
-                    - <b>Alpine</b> Lorem ipsum dolor sit amet.<br>
-                    - <b>Linux Mint</b> Lorem ipsum dolor sit amet.<br>
+                    - <b onclick="https://ubuntu.com" class="underline cursor-pointer">Ubuntu</b> Lorem ipsum dolor sit amet.<br>
+                    - <b onclick="https://ubuntu.com" class="underline cursor-pointer">Manjaro</b> Lorem ipsum dolor sit amet.<br>
+                    - <b onclick="https://ubuntu.com" class="underline cursor-pointer">Arch Linux</b> Lorem ipsum dolor sit amet.<br>
+                    - <b onclick="https://ubuntu.com" class="underline cursor-pointer">Fedora</b> Lorem ipsum dolor sit amet.<br>
+                    - <b onclick="https://ubuntu.com" class="underline cursor-pointer">Debian</b> Lorem ipsum dolor sit amet.<br>
+                    - <b onclick="https://ubuntu.com" class="underline cursor-pointer">Alpine</b> Lorem ipsum dolor sit amet.<br>
                 </div>
             </div>
             <div class="md:hidden img w-full flex items-center justify-center">
@@ -78,18 +80,17 @@
         <div class="h-[0.1px] w-[90%] bg-stone-800/10"></div>
         <div class="box-2 w-[90%] max-w-[1200px] flex gap-20 md:gap-2 md:flex-row justify-center flex-col">
             <div class="md:hidden img w-full flex items-center justify-center">
-                <img class="h-20" src="distros/ubuntu-primary.png">
+                <img class="h-20" src="distros/arch-linux-primary.png">
             </div>
             <div class="text px-8">
                 <div class="title text-5xl">Features</div>
                 <div class="description mt-4">
-                    - <b>Ubuntu</b> Lorem ipsum dolor sit amet.<br>
-                    - <b>Manjaro</b> Lorem ipsum dolor sit amet.<br>
-                    - <b>Arch Linux</b> Lorem ipsum dolor sit amet.<br>
-                    - <b>Fedora</b> Lorem ipsum dolor sit amet.<br>
-                    - <b>Debian</b> Lorem ipsum dolor sit amet.<br>
-                    - <b>Alpine</b> Lorem ipsum dolor sit amet.<br>
-                    - <b>Linux Mint</b> Lorem ipsum dolor sit amet.<br>
+                    - <b onclick="https://ubuntu.com" class="underline cursor-pointer">Ubuntu</b> Lorem ipsum dolor sit amet.<br>
+                    - <b onclick="https://ubuntu.com" class="underline cursor-pointer">Manjaro</b> Lorem ipsum dolor sit amet.<br>
+                    - <b onclick="https://ubuntu.com" class="underline cursor-pointer">Arch Linux</b> Lorem ipsum dolor sit amet.<br>
+                    - <b onclick="https://ubuntu.com" class="underline cursor-pointer">Fedora</b> Lorem ipsum dolor sit amet.<br>
+                    - <b onclick="https://ubuntu.com" class="underline cursor-pointer">Debian</b> Lorem ipsum dolor sit amet.<br>
+                    - <b onclick="https://ubuntu.com" class="underline cursor-pointer">Alpine</b> Lorem ipsum dolor sit amet.<br>
                 </div>
             </div>
             <div class="hidden max-w-[200px] md:flex img w-full items-center justify-center items-center">
@@ -97,30 +98,112 @@
             </div>
         </div>
     </div>
-    <div class="comparision flex bg-black items-center justify-center w-full h-[80vh]">
-        <div class="h-[80%] w-[90%] flex items-center justify-center flex-col text-white max-w-[1200px]">
+    <div class="compare py-20 w-full flex border-t-[0.1px] border-stone-400/50 items-center justify-center">
+        <div class="inner flex items-center flex-col justify-center y-10 h-[80%] w-[90%] max-w-[1200px]">
+            <div class="text">
+                <div class="title text-5xl text-center">Compare OS</div>
+                <div class="description text-center">and decide which os suits you the best!</div>
+            </div>
+            <div class="mt-15 w-[90%] gap-5 grid grid-cols-1 md:grid-cols-3">
+                <div class="box border-1 flex gap-10 flex-col items-center justify-center border-dashed p-10">
+                    <div class="top flex items-center justify-center gap-5 flex-col">
+                        <div class="logo max-w-[200px]"><img src="distros/ubuntu-primary.png" alt=""></div>
+                        <!-- <div class="title text-2xl">Ubuntu</div> -->
+                    </div>
+                    <div class="bottom gap-7 flex items-center justify-center flex-col">
+                        <div class="pros">
+                            <b class="flex items-center gap-2 mb-2"><span class="material-symbols-outlined">check_circle</span> PROS</b>
+                            - Lorem ipsum dolor sit amet. <br>
+                            - Lorem ipsum dolor sit amet. <br>
+                            - Lorem ipsum dolor sit amet. <br>
+                            - Lorem ipsum dolor sit amet. <br>
+                            - Lorem ipsum dolor sit amet. <br>
+                        </div>
+                        <div class="cons">
+                            <b class="flex items-center gap-2 mb-2"><span class="material-symbols-outlined">cancel</span>CONS</b>
+                            - Lorem ipsum dolor sit amet. <br>
+                            - Lorem ipsum dolor sit amet. <br>
+                            - Lorem ipsum dolor sit amet. <br>
+                            - Lorem ipsum dolor sit amet. <br>
+                            - Lorem ipsum dolor sit amet. <br>
+                        </div>
+                    </div>
+                </div>
+                <div class="box  border-1 flex gap-10 flex-col items-center justify-center border-dashed p-10">
+                    <div class="top flex items-center justify-center gap-5 flex-col">
+                        <div class="logo max-w-[200px]"><img src="distros/manjaro-primary.png" alt=""></div>
+                        <!-- <div class="title text-2xl">Ubuntu</div> -->
+                    </div>
+                    <div class="bottom gap-7 flex items-center justify-center flex-col">
+                        <div class="pros">
+                            <b class="flex items-center gap-2 mb-2"><span class="material-symbols-outlined">check_circle</span> PROS</b>
+                            - Lorem ipsum dolor sit amet. <br>
+                            - Lorem ipsum dolor sit amet. <br>
+                            - Lorem ipsum dolor sit amet. <br>
+                            - Lorem ipsum dolor sit amet. <br>
+                            - Lorem ipsum dolor sit amet. <br>
+                        </div>
+                        <div class="cons">
+                            <b class="flex items-center gap-2 mb-2"><span class="material-symbols-outlined">cancel</span>CONS</b>
+                            - Lorem ipsum dolor sit amet. <br>
+                            - Lorem ipsum dolor sit amet. <br>
+                            - Lorem ipsum dolor sit amet. <br>
+                            - Lorem ipsum dolor sit amet. <br>
+                            - Lorem ipsum dolor sit amet. <br>
+                        </div>
+                    </div>
+                </div>
+                <div class="box border-1 flex gap-10 flex-col items-center justify-center border-dashed p-10">
+                    <div class="top flex items-center justify-center gap-5 flex-col">
+                        <div class="logo max-w-[200px]"><img src="distros/arch-linux-primary.png" alt=""></div>
+                        <!-- <div class="title text-2xl">Ubuntu</div> -->
+                    </div>
+                    <div class="bottom gap-7 flex items-center justify-center flex-col">
+                        <div class="pros">
+                            <b class="flex items-center gap-2 mb-2"><span class="material-symbols-outlined">check_circle</span> PROS</b>
+                            - Lorem ipsum dolor sit amet. <br>
+                            - Lorem ipsum dolor sit amet. <br>
+                            - Lorem ipsum dolor sit amet. <br>
+                            - Lorem ipsum dolor sit amet. <br>
+                            - Lorem ipsum dolor sit amet. <br>
+                        </div>
+                        <div class="cons">
+                            <b class="flex items-center gap-2 mb-2"><span class="material-symbols-outlined">cancel</span>CONS</b>
+                            - Lorem ipsum dolor sit amet. <br>
+                            - Lorem ipsum dolor sit amet. <br>
+                            - Lorem ipsum dolor sit amet. <br>
+                            - Lorem ipsum dolor sit amet. <br>
+                            - Lorem ipsum dolor sit amet. <br>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="choose flex bg-black items-center justify-center w-full h-[80vh]">
+        <div class="min-h-[80%] w-[90%] flex items-center justify-center flex-col text-white max-w-[1200px]">
             <div class="text mb-10">
                 <div class="title text-5xl text-center">Choose An OS</div>
                 <div class="description text-center">your os is your tool, asset, your everything</div>
             </div>
-            <div class="compare gap-5 grid justify-center items-center place-content-center grid-cols-3">
-                <div class="cursor-pointer h-20 text-center flex items-center p-9 py-[25%] flex flex-col gap-2 justify-between">
-                    <img src="distros/ubuntu-primary.png" alt="" class="grayscale-[100%] invert brightness-[150%] contrast-[150%]">
+            <div class="gap-5 grid justify-center items-center place-content-center grid-cols-2 md:grid-cols-3">
+                <div onclick="document.location.href = 'https://ubuntu.com/'" class="cursor-pointer h-20 text-center flex items-center p-9 py-[25%] flex flex-col gap-2 justify-between ">
+                    <img src="distros/ubuntu-primary.png" alt="" class="grayscale-[100%] invert brightness-[150%] contrast-[150%] hover:grayscale-[0%] hover:brightness-[100%] hover:contrast-[100%] hover:saturate-[100%] hover:invert-0">
                 </div>
-                <div class="cursor-pointer h-20 text-center flex items-center p-9 py-[25%] flex flex-col gap-2 justify-between">
-                    <img src="distros/alpine_linux-primary.png" alt="" class="grayscale-[100%] invert contrast-[2000%]">
+                <div onclick="document.location.href = 'https://alpinelinux.org/'" class="cursor-pointer h-20 text-center flex items-center p-9 py-[25%] flex flex-col gap-2 justify-between ">
+                    <img src="distros/alpine_linux-primary.png" alt="" class="grayscale-[100%] invert brightness-[150%] contrast-[150%] hover:grayscale-[0%] hover:brightness-[100%] hover:contrast-[100%] hover:saturate-[100%] hover:invert-0">
                 </div>
-                <div class="cursor-pointer h-20 text-center flex items-center p-9 py-[25%] flex flex-col gap-2 justify-between">
-                    <img src="distros/fedora-primary.png" alt="" class="grayscale-[100%] brightness-[200%] contrast-[2000%]">
+                <div onclick="document.location.href = 'https://fedoraproject.org/'" class="cursor-pointer h-20 text-center flex items-center p-9 py-[25%] flex flex-col gap-2 justify-between">
+                    <img src="distros/fedora-primary.png" alt="" class="grayscale-[100%] brightness-[100%] contrast-[2000%]  hover:grayscale-[0%] hover:brightness-[100%] hover:contrast-[100%] hover:saturate-[100%] hover:invert-0">
                 </div>
-                <div class="cursor-pointer h-20 text-center flex items-center p-9 py-[25%] flex flex-col gap-2 justify-between">
-                    <img src="distros/arch-linux-primary.png" alt="" class="grayscale-[100%] hover:grayscale-[0%] hover:saturate-[1000%] hover:contrast-[0%] hover:brightness-[100%] brightness-[1000%] contrast-[100%]">
+                <div onclick="document.location.href = 'https://archlinux.org/'" class="cursor-pointer h-20 text-center flex items-center p-9 py-[25%] flex flex-col gap-2 justify-between">
+                    <img src="distros/arch-linux-primary.png" alt="" class="grayscale-[100%]  hover:grayscale-[0%] hover:brightness-[100%] hover:contrast-[100%] hover:saturate-[100%] hover:invert-0 brightness-[200%] contrast-[100%]">
                 </div>
-                <div class="cursor-pointer h-20 text-center flex items-center p-9 py-[25%] flex flex-col gap-2 justify-between">
-                    <img src="distros/manjaro-primary.png" alt="" class="grayscale-[100%] invert contrast-[2000%]">
+                <div onclick="document.location.href = 'https://manjaro.org/'" class="cursor-pointer h-20 text-center flex items-center p-9 py-[25%] flex flex-col gap-2 justify-between ">
+                    <img src="distros/manjaro-primary.png" alt="" class="grayscale-[100%] invert brightness-[150%] contrast-[150%] hover:grayscale-[0%] hover:brightness-[100%] hover:contrast-[100%] hover:saturate-[100%] hover:invert-0">
                 </div>
-                <div class="cursor-pointer h-20 text-center flex items-center p-9 py-[25%] flex flex-col gap-2 justify-between">
-                    <img src="distros/debian-primary.png" alt="" class="grayscale-[100%] invert contrast-[2000%]">
+                <div onclick="document.location.href = 'https://debian.org/'" class="cursor-pointer h-20 text-center flex items-center p-9 py-[25%] flex flex-col gap-2 justify-between ">
+                    <img src="distros/debian-primary.png" alt="" class="grayscale-[100%] invert brightness-[150%] contrast-[150%] hover:grayscale-[0%] hover:brightness-[100%] hover:contrast-[100%] hover:saturate-[100%] hover:invert-0">
                 </div>
             </div>
         </div>
@@ -135,6 +218,9 @@
     <script src="index.js"></script>
 </body>
 <style>
+    * {
+        scroll-behavior: smooth;
+    }
     .bw-filter {
         filter: grayscale(100%);
         cursor: pointer;
